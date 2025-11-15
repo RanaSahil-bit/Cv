@@ -1,0 +1,66 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #eef1f5;
+  padding: 20px;
+}
+
+/* Main App container */
+.App {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Section Styling (applies to all components) */
+section {
+  background: #ffffff;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Hover animation */
+section:hover {
+  transform: translateY(-5px);
+}
+
+/* Headings */
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+/* Text */
+section p,
+section li {
+  color: #444444;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Lists */
+ul {
+  margin-left: 20px;
+}
+
+/* Links */
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
